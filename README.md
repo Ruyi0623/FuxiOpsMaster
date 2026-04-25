@@ -4,7 +4,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Model Size](https://img.shields.io/badge/Parameters-3B-green)]()
-[![ModelScope](https://img.shields.io/badge/魔搭-Fuxi--OM-blue)]((https://www.modelscope.cn/models/Ruyi0623/Fuxi-OM-1.0))
+[![ModelScope](https://img.shields.io/badge/魔搭-Fuxi--OM-blue)](https://www.modelscope.cn/models/Ruyi0623/Fuxi-OM-1.0)
 
 **面向服务器运维与自动化脚本生成的大型语言模型**  
 *An LLM purpose‑built for server operations and automation scripting*
@@ -44,7 +44,7 @@
 
 | 版本                | 参数量 | 下载链接                                                              | 备注                 |
 |---------------------|--------|-----------------------------------------------------------------------|----------------------|
-| Fuxi-OM-1.0     | 3B     | [Model Scope]((https://www.modelscope.cn/models/Ruyi0623/Fuxi-OM-1.0)      | 基座模型，可二次微调 |
+| Fuxi-OM-1.0     | 3B     | [Model Scope](https://www.modelscope.cn/models/Ruyi0623/Fuxi-OM-1.0)      | 基座模型，可二次微调 |
 
 > 所有模型均采用 **Apache 2.0** 协议开源，可商用。
 
